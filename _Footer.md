@@ -1,1 +1,1 @@
-> *Copyright 2017 Kaidan Gustave*
+*Copyright 2017 Kaidan Gustave*
