@@ -153,8 +153,9 @@ on what you are working on.
 >   + A repository blacklist for any project under [NightFuryBot](https://github.com/NightFuryBot/) without chance of repeal.
 >   + A ban from any servers we have the ability to do so on
 >   + And (depending on the severity of the attempt) a report to Discord's User Abuse Center (`abuse@discordapp.com`).
->   Please note this particular case is typically obvious, and is always with the consideration of intent.<br>
->   IE: It's one thing to accidentally leak a token, it's a completely different thing to leak a token *on purpose*
+>
+> Please note the last case is always an obvious abuse, and is always with the consideration of intent.<br>
+> IE: It's one thing to accidentally leak a token, it's a completely different thing to leak a token *on purpose*
 >
 
 Like most things regarding contributions, any of the developers of NightFury will be able to
