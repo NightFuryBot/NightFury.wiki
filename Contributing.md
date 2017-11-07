@@ -130,26 +130,32 @@ We love to see people willing to do work on the bot, but uncomment code makes us
 less motivated to review your PR, and it can make or break your chances depending
 on what you are working on.
 
-There are, in some cases, certain kinds submissions that will __**NEVER**__ be merged
-from contributors who are not official developers of the bot.
-
-**If you are considering contributing to NightFury, I strongly recommend you make sure
-it isn't on this list:**
-+ Addition of a new language or framework will be **REJECTED**.
-+ Commit(s) that do not meet our definition of [significant](https://github.com/NightFuryBot/NightFury/wiki/Contributing#significant) will almost always be **REJECTED**.
-+ Modifications in code regarding the database, information handling, or other sensitive
-  areas of the code without assistance of an official developer will be **REJECTED** and
-  a possible blacklisting from the bot and repo if malicious intent is considered.
-+ Code that makes NightFury easier to self-host for the purpose of using it for personal
-  benefit (IE: you made it easier to steal from us) will be **DENIED** and (if necessary)
-  legal action will be taken if it can be proven you did in fact self-host the code for your
-  own benefit without following the terms of [our licensing](https://github.com/NightFuryBot/NightFury/blob/master/LICENSE.md).
-+ Integrity breaches, such as leaking data, deletion of resources, or any other kinds of 
-  attempts to deny our service from operating correctly will result in:
-    + Full blacklist from the bot.
-    + A repository blacklist for any project under [NightFuryBot](https://github.com/NightFuryBot/) without chance of repeal.
-    + A ban from any servers we have the ability to do so on
-    + And (depending on the severity of the attempt) a report to Discord's User Abuse Center (`abuse@discordapp.com`).
+>
+> #### Unacceptable Changes
+> 
+> There are, in some cases, certain kinds submissions that will __**NEVER**__ be merged
+> from contributors who are not official developers of the bot.
+>
+> **If you are considering contributing to NightFury, I strongly recommend you make sure
+> it isn't on this list:**
+> + Addition of a new language or framework will be **REJECTED**.
+> + Commit(s) that do not meet our definition of [significant](https://github.com/NightFuryBot/NightFury/wiki/Contributing#significant) will almost always be **REJECTED**.
+> + Modifications in code regarding the database, information handling, or other sensitive
+>   areas of the code without assistance of an official developer will be **REJECTED** and
+>   a possible blacklisting from the bot and repo if malicious intent is considered.
+> + Code that makes NightFury easier to self-host for the purpose of using it for personal
+>   benefit (IE: you made it easier to steal from us) will be **DENIED** and (if necessary)
+>   legal action will be taken if it can be proven you did in fact self-host the code for your
+>   own benefit without following the terms of [our licensing](https://github.com/NightFuryBot/NightFury/blob/master/LICENSE.md).
+> + Integrity breaches, such as leaking data, deletion of resources, or any other kinds of 
+>   attempts to deny our service from operating correctly will result in:
+>   + Full blacklist from the bot.
+>   + A repository blacklist for any project under [NightFuryBot](https://github.com/NightFuryBot/) without chance of repeal.
+>   + A ban from any servers we have the ability to do so on
+>   + And (depending on the severity of the attempt) a report to Discord's User Abuse Center (`abuse@discordapp.com`).
+>   Please note this particular case is typically obvious, and is always with the consideration of intent.<br>
+>   IE: It's one thing to accidentally leak a token, it's a completely different thing to leak a token *on purpose*
+>
 
 Like most things regarding contributions, any of the developers of NightFury will be able to
 confirm whether changes you make that you are unsure of are grounds for any of the mentioned
